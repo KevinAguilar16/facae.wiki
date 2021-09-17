@@ -1,7 +1,9 @@
+### Directorio de almacenamiento
 Los archivos PDF estarán guardados en un directorio en la nube.
 ```
 facae\pdfs
 ```
+### Códio para el nombre del archivo PDF.
 Los nombres de los archivos, serán codificados de la siguiente manera:
 <fecha de creación>-<iniciales del creador>-<Número secuencial>
 
