@@ -5,7 +5,7 @@ El módulo de institución permite definir el nombre de la institución o empres
 
   - Controlador(Institucion.php)
   - Modelo (Institucion_modelo.php)
-  -Vista (modelo_record.php, modelo_list.php, modelo_form.php, modelo_edit.php)
+  - Vista (modelo_record.php, modelo_list.php, modelo_form.php, modelo_edit.php)
 
 > Base de datos
 
