@@ -16,3 +16,26 @@ git add .        //Este comando permite sumar los cambios a la rama local (origi
 git commit -m <Mensaje>  // Este mando permite colocar un comentario sobre lo que se realizo
 git push origin main    // Este comando permite hacer mesclar los cambio a la rama remota
 ```
+
+## Quienes estan contribuyendo con el proyecto
+Para saber quienes estan contribuyendo en las actualizaciones del proyecto utilizamos el siguiente comanto git:
+```
+git log --format='%aN' | sort -u 
+```
+
+La salida sería:
+
+```
+Damaris
+educaysoft
+Kevin Aguilar
+KevinAguilar16
+Stalin Francis
+Stalin Francis Quinde
+```
+
+
+
+
+
+
