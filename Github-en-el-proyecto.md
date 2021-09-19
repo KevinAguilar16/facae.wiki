@@ -48,7 +48,21 @@ La salida seria:
   2  Damaris
 ```
 
+## Detalle del trabajo relizado por colaborador
+Si se quiere saber detalles como lineas sumadas, modificadas, borradas se utiliza el siguiente comando git:
 
+```
+git log --author="Damaris" --pretty=tformat: --numstat | awk '{inserted+=$1; deleted+=$2; delta+=$1-$2; ratio=deleted/inserted} END {printf "Commit stats:\n- Lines added (total)....  %s\n- Lines deleted (total)..  %s\n- Total lines (delta)....  %s\n- Add./Del. ratio (1:n)..  1 : %s\n", inserted, deleted, delta, ratio }' -
 
+```
+
+La salida a esta consulta  es:
+```
+Commit stats:
+- Lines added (total)....  389
+- Lines deleted (total)..  48
+- Total lines (delta)....  341
+- Add./Del. ratio (1:n)..  1 : 0.123393
+```
 
 
