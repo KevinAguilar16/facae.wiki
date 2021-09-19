@@ -1,7 +1,17 @@
 ## Institución
 El módulo de institución permite definir el nombre de la institución o empresa donde el sistemas va a ser instalado.
-- idinstitucion
-- nombre
+
+> Arquitectura
+
+  - Controlador(Institucion.php)
+  - Modelo (Institucion_modelo.php)
+  -Vista (modelo_record.php, modelo_list.php, modelo_form.php, modelo_edit.php)
+
+> Base de datos
+
+ - idinstitucion
+ - nombre
+
 ## Unidad 
 Todas las instituciones estan constituidas de algunas unidades funcionales, ejemplo laas universidades tiene como unidades las facultades.
 - idinstitucion
