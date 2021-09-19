@@ -25,8 +25,9 @@ Este modulo permite guarda la ruta donde tenermos guardado los pdf, cada directo
 - ruta
 ## Documento
 Este módulo permite ingresar, actualizar y eliminar la información acerca de un documento, cada uno de los registros creados tiene como soporte un archivo en PDF, el nombre del archivo PDF debe estar registrado.
-`
-!Datos
+
+
+>Datos
 - iddocumento
 - fechaelaboracion
 - fechaentrerecep
