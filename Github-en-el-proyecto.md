@@ -33,7 +33,20 @@ KevinAguilar16
 Stalin Francis
 Stalin Francis Quinde
 ```
-
+## Que tanto ha trabajado cada colaborador
+Si se quiere saber la cantidad de actualizaciones que ha realizado cada colaborador en el proyecto se utiliza el comando Git siguinte:
+```
+git shortlog -sn
+```
+La salida seria:
+```
+ 41  Stalin Francis
+ 28  Stalin Francis Quinde
+ 26  KevinAguilar16
+ 24  educaysoft
+  6  Kevin Aguilar
+  2  Damaris
+```
 
 
 
