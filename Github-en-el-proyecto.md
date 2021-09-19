@@ -5,3 +5,14 @@ El primer comando que debía ejecutar los colaboradores en su máquina local es.
 git clone <repo>
 ```
 Este comando crea un repositorio de forma local, y por defecto crea solo una rama la cual la llama **origin**
+
+Cuado ya se tiene todos los archivos clonados en el hosting local, se pueden hacer modificación y verificar estas modificaciones en el navegador, claro que previamente tuvo que haberse convertidos la maquina en un servidor web, para los usuarios de windows necesariamente tenian que haber instalado el xampp.
+
+Después de hacer las modificaciones requeridas, las secuencia de comandos par actualizar el repositorio GitHub en la nube es la siguiente:
+
+```
+git status       //Este comando permite verificar cuales son los cambios
+git add .        //Este comando permite sumar los cambios a la rama local (origin)
+git commit -m <Mensaje>  // Este mando permite colocar un comentario sobre lo que se realizo
+git push origin main    // Este comando permite hacer mesclar los cambio a la rama remota
+```
