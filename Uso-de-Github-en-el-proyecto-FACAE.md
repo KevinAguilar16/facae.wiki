@@ -65,4 +65,14 @@ Commit stats:
 - Add./Del. ratio (1:n)..  1 : 0.123393
 ```
 
+## Resolución de conflictos
+
+
+Un caso muy frecuente es cuando se clona el repositorio para realizar alguna modificación, pero otra personas realiza al mismo tiempo una actualización al mismo archivo, lo que resulta en un confico que se detectara cuando ser realiza el  `git pull` previa al `git push` ya que Git no puede tomar discisiones por si sola cual de los archivo dejar y cual borrar pero no puede mesclar los dos cambios.
+
+```
+git stash
+git pull --rebase origin main
+git stash pop
+```  
 
