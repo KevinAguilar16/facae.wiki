@@ -68,7 +68,9 @@ Commit stats:
 ## Resolución de conflictos
 
 
-Un caso muy frecuente es cuando se clona el repositorio para realizar alguna modificación, pero otra personas realiza al mismo tiempo una actualización al mismo archivo, lo que resulta en un confico que se detectara cuando ser realiza el  `git pull` previa al `git push` ya que Git no puede tomar discisiones por si sola cual de los archivo dejar y cual borrar pero no puede mesclar los dos cambios.
+Un caso muy frecuente es cuando se clona el repositorio para realizar alguna actualización en un archivo específico, pero después de hacer la clonación a la máquina local, uno de los colaboradores también realiza al mismo tiempo una actualización al mismo archivo, esto resulta en un conflicto que se detectará cuando se realiza el  `git pull` previa al `git push` para actualiar el respositorio remoto, y esto se debe a que Github no puede tomar dicisiones por si sola en cuanto a cual de las versiones de los archivos dejar y cual eliminar y que que no puede mesclar las dos actualaciones.
+
+Una solución valida es la siguiente:
 
 ```
 git stash
@@ -76,3 +78,4 @@ git pull --rebase origin main
 git stash pop
 ```  
 
+El comando `git stash` almacena temporalmente (o guarda en un stash) los cambios que hayas efectuado en el código en el que estás trabajando para que puedas trabajar en otra cosa y, más tarde, regresar y volver a aplicar los cambios más tarde. Guardar los cambios en stashes resulta práctico si tienes que cambiar rápidamente de contexto y ponerte con otra cosa, pero estás en medio de un cambio en el código y no lo tienes todo listo para confirmar los cambios.
