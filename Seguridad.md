@@ -22,18 +22,15 @@ La estrategia a tomar es que cuando se ejecute es función, primero se verifique
 
 
 
-```sh
-
- if(isset($this->session->userdata['logged_in'])){
+>if(isset($this->session->userdata['logged_in'])){
    
-    YA SE HA VALIDADO EL USUARIO Y CONTRASEÑA POR LO QUE  INGRESA AL MODULO DE PERSONA
+>>    YA SE HA VALIDADO EL USUARIO Y CONTRASEÑA POR LO QUE  INGRESA AL MODULO DE PERSONA
 
- }else{
+> }else{
 
-   NO SE HA VALIDADO EL USUARIO Y CONTRASEÑA POR LO QUE SE PIDE INGRESAR USUARIO Y CONTRASEÑ
+>>   NO SE HA VALIDADO EL USUARIO Y CONTRASEÑA POR LO QUE SE PIDE INGRESAR USUARIO Y CONTRASEÑ
 
-}
-```
+>>}
  
 El código queda de la siguiente manera para el módulo de persona:
 
