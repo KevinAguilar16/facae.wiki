@@ -8,7 +8,7 @@ Uno de los puntos de vulnerabilidad es el acceso a los modulos con simplemente e
 Para impedir esto es importante saber que todos los modulos ejecutan inicialmente la función index()  del archivo controlador, por ejemplo para ingresar al módulo persona se ejecuta el archivo **Persona.php**, este archivo se encuentra en el directorio controlador del proyecto. 
 
 
-``sh
+```sh
 public function index(){
           $data['persona']=$this->persona_model->persona(6)->row_array();
           $data['title']="Modulo de Personas";
